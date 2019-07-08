@@ -5,4 +5,5 @@ Welcome to the Team Cactus wiki!
 ## Dev Diaries
 ### Day 1
 [Afternoon Stand-Up](https://github.com/breycarr/deep_root/wiki/8-July-Afternoon-Stand-Up)
+
 [Retro](https://github.com/breycarr/deep_root/wiki/8-July-Retro)
