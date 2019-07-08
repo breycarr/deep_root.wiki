@@ -1,3 +1,4 @@
+![](https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus2.jpg?raw=true)
 ## What did we do today?
 * Decided on project, team name and MVP and got feedback
 * Shopping spree
@@ -22,3 +23,4 @@
 * Learning Python syntax, CircuitPython, test framework
 * Modelling
 * Looking at basic electronics tutorial
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/8july_retro.jpg?raw=true)
