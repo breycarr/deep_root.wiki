@@ -1,3 +1,4 @@
+![Cactus by Laurence](https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus1.jpg?raw=true)
 ## Check-in
 * Very excited, fresh (for about five minutes)
 * Nervous about learning python and a new suite
@@ -21,7 +22,5 @@
 * Hardware indecision
 * We're new to python, we don't know what we don't what we don't know yet!
 * Learning the new team set-up
-
-![Cactus by Laurence](https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus1.jpg?raw=true)
 
 ![Stand-up whiteboard notes](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/8july_afternoon_standup.jpg?raw=true)
