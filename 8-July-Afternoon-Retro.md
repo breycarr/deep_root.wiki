@@ -10,7 +10,7 @@
   * pH level sensor (later implementation)
   * light sensor (later implementation)
 * Decide where to buy from
-  * pi maroni
+  * pimoroni
   * pi hut
 * Mob to write up MVP
 * Mob user stories
@@ -21,3 +21,4 @@
 * Hardware indecision
 * We're new to python, we don't know what we don't what we don't know yet!
 * Learning the new team set-up
+* 
