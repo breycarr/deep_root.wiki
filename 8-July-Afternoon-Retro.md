@@ -5,17 +5,17 @@
 
 ## What are we working on?
 * Decide hardware to buy
-> Moisture sensors (MVP)
-> LED lights (MVP)
-> pH level sensor (later implementation)
-> light sensor (later implementation)
+  * Moisture sensors (MVP)
+  * LED lights (MVP)
+  * pH level sensor (later implementation)
+  * light sensor (later implementation)
 * Decide where to buy from
-> pi maroni
-> pi hut
+  * pi maroni
+  * pi hut
 * Mob to write up MVP
 * Mob user stories
 * Research Python software and install
-> potentially learn via translation
+  * potentially learn via translation
 
 ## What are our potential blockers
 * Hardware indecision
