@@ -1,6 +1,6 @@
 ## Welcome to the Team Cactus wiki!
 
-![](https://vignette.wikia.nocookie.net/digimon/images/4/4d/Togemon_b.jpg/revision/latest?cb=20090205060244)
+![](https://dejpknyizje2n.cloudfront.net/marketplace/products/pixel-art-cactus-character-sticker-1540489666.5105028.png)
 
 ## Dev Diaries
 ### Day 1
