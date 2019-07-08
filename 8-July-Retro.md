@@ -23,4 +23,5 @@
 * Learning Python syntax, CircuitPython, test framework
 * Modelling
 * Looking at basic electronics tutorial
+## Whiteboard Notes
 ![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/8july_retro.jpg?raw=true)
