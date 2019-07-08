@@ -20,4 +20,5 @@
 ## Next Steps
 * Formally write out MVP and user stories
 * Learning Python syntax, CircuitPython, test framework
+* Modelling
 * Looking at basic electronics tutorial
