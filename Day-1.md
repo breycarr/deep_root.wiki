@@ -1,5 +1,5 @@
 ## Afternoon Retro
-<img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus1.jpg?raw=true', width='200', height='200'/>
+<img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus1.jpg?raw=true' width='200' height='200'>
 ### Check-in
 * Very excited, fresh (for about five minutes)
 * Nervous about learning python and a new suite
