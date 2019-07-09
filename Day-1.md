@@ -1,5 +1,5 @@
 ## Afternoon Retro
-![Cactus by Laurence](https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus1.jpg?raw=true)
+![Cactus by Laurence](https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus1.jpg?raw=true | =250x250)
 ### Check-in
 * Very excited, fresh (for about five minutes)
 * Nervous about learning python and a new suite
