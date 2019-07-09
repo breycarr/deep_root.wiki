@@ -27,7 +27,7 @@ A moisture sensor in the soil --> raspberry pi  connected to cables with lights 
 #### Hardware
 - Raspberry Pi
 - Moisture sensor
-- LED's
+- LEDs
 - Breadboard
 
 #### Software
