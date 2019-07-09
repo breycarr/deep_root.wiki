@@ -4,4 +4,5 @@
 
 ## Dev Diaries
 [8 July](https://github.com/breycarr/deep_root/wiki/Day-1)
+
 [9 July](https://github.com/breycarr/deep_root/wiki/Day-2)
