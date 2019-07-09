@@ -1,5 +1,4 @@
-# Project C A C T U S 
-## Minimal Viable Product (MVP)
+# Minimal Viable Product
 
 A red light, attached to a Raspberry Pi, will turn on if the plant soil moisture is too low for that particular plant. A green light will turn on if the plant is happy and a blue light will turn on if the soil has too much moisture.
 
