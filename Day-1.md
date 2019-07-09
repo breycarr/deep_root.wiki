@@ -25,7 +25,7 @@
 ### Whiteboard Notes
 ![Stand-up whiteboard notes](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/8july_afternoon_standup.jpg?raw=true)
 ## Retro
-![](https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus2.jpg?raw=true)
+<img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus2.jpg?raw=true' width='50%' height='50%'>
 ### What did we do today?
 * Decided on project, team name and MVP and got feedback
 * Shopping spree
