@@ -1,0 +1,1 @@
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/deep_root_planning.jpg?raw=true)
