@@ -15,7 +15,8 @@ Feeling good, getting plant, soil + pot tonight. _Sololearn_ taking too long. Wr
 * Mocking and stubbing hardware. Do we have to test Circuit Python? -> Python that connects us to the hardware. Python with a few extras that allows us to connect to hardware. 
 * Pip is the package installer. Pip is equivalent of bundle. Library is the equivalent of gem. 
 
-
+*Whiteboard Notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/9july_morning_standup.jpg?raw=true)
 
 ## Afternoon Standup
 
@@ -36,6 +37,9 @@ _Tasks_: Mob as we are all new to everything.
 _Blockers_ : 
 * The raspberry pi setup. 
 * Mocking / stubbing in Python.
+
+_Whiteboard Notes_
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/9july_afternoon_standup.jpg?raw=true)
 
 ## Retro
 
@@ -60,3 +64,6 @@ _Next steps_
 * Hardware setup: turn LED lights on with code and get readings from soil sensor.
 * Coding - writing the Light / Soil classes to connect to hardware.
 * Clarify where we put the code: Are we going to write code to put on raspberry pi? Or do we use it via computer?
+
+_Whiteboard Notes_
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/9july_retro.jpg?raw=true)
