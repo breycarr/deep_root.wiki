@@ -20,7 +20,6 @@ So I can easily tell if I need to drain the water in my plant,
 I want to see a blue light if my plant’s soil moisture is too high.
 ```
 
-
 ### Basic Setup
 A moisture sensor in the soil --> raspberry pi  connected to cables with lights which are placed in the breadboard. 
 
@@ -34,5 +33,8 @@ A moisture sensor in the soil --> raspberry pi  connected to cables with lights 
 - Python
 - Testing: PiTest
 
-
+#### Model
 ![](https://github.com/breycarr/deep_root/blob/master/public/images/models/deep_root_mvp_model.png)
+
+#### Whiteboard Notes
+![](https://github.com/breycarr/deep_root/blob/master/public/images/models/MVP_and_user_stories.jpg?raw=true)
