@@ -34,5 +34,29 @@ _Tasks_: Mob as we are all new to everything.
 * Look at Circuit Python for tests.
 
 _Blockers_ : 
-* The raspberry pi setup 
-* Mocking / stubbing in Python
+* The raspberry pi setup. 
+* Mocking / stubbing in Python.
+
+## Retro
+
+_Check-in_
+* All quite tired after difficult Pi setup.
+
+_What did we do?_
+* Learnt more python syntax and using in terminal but haven’t got to grips with mocking.
+* Tried to set up raspberry pi headlessly.
+
+_What Went Well?_
+* Mobbing team learnings with Python methods, syntax rules, importing files etc. Comparing what we understand to Ruby.
+* Getting insight on difficulty with Pi Connectivity.
+
+_What Can We Improve?_
+* Break up into pairs when we’re blocked.
+* Other pair can learn more on Python.
+
+_Next steps_
+* Get Pi up and running - using Pi on desktop.
+* Clarify setup with Python Circuit and bus model to communicate with sensor.
+* Hardware setup: turn LED lights on with code and get readings from soil sensor.
+* Coding - writing the Light / Soil classes to connect to hardware.
+* Clarify where we put the code: Are we going to write code to put on raspberry pi? Or do we use it via computer?
