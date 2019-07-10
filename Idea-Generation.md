@@ -1,0 +1,1 @@
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/Idea_meeting.jpg?raw=true)
