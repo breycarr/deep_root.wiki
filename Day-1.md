@@ -1,6 +1,4 @@
 ## Afternoon Retro
-<img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus1.jpg?raw=true' width='50%' height='50%'>
-
 ### Check-in
 * Very excited, fresh (for about five minutes)
 * Nervous about learning python and a new suite
@@ -25,8 +23,6 @@
 ### Whiteboard Notes
 ![Stand-up whiteboard notes](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/8july_afternoon_standup.jpg?raw=true)
 ## Retro
-<img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/Cactus2.jpg?raw=true' width='50%' height='50%'>
-
 ### What did we do today?
 * Decided on project, team name and MVP and got feedback
 * Shopping spree
