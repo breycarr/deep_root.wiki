@@ -4,8 +4,11 @@
 
 ## Project Planning
 [Idea Generation](https://github.com/breycarr/deep_root/wiki/Idea-Generation)
+
 [DeepRoot Planning](https://github.com/breycarr/deep_root/wiki/DeepRoot-planning)
+
 [Agile Process](https://github.com/breycarr/deep_root/wiki/Agile-Process)
+
 [MVP and User Stories](https://github.com/breycarr/deep_root/wiki/MVP)
 
 ## Dev Diaries
