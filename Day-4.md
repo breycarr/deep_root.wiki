@@ -36,3 +36,11 @@
 *Blockers*
 * Issues with hardware, plugging things in incorrectly, things going 'pop'
 * Hardware merge conflicts (moving LEDs onto pi 4 pin board, conflict with soil moisture sensor)
+
+## Post-MVP Meeting
+
+*What do we want to do next*
+* Re-organise project folders/ files
+* Unit test Plant/ Light classes?
+* Refactoring Light class
+* New features/ user stories
