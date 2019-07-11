@@ -18,4 +18,4 @@
 
 [10 July](https://github.com/breycarr/deep_root/wiki/Day-3)
 
-[11 July] (https://github.com/breycarr/deep_root/wiki/Day-4)
+[11 July](https://github.com/breycarr/deep_root/wiki/Day-4)
