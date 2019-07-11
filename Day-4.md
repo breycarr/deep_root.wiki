@@ -17,3 +17,22 @@
 * Merge conflicts
 * Mocking in Python
 * Soil readings/ calibration
+
+## Afternoon Standup
+
+*Check-in*
+* Laurence: blissed out
+* Ollie: migraine may be coming on
+* Ben: feeling great
+* Frankie: slightly dizzy from trying VR, excited to get the hardware connected
+
+*What do we want to do this afternoon*
+* Write loop the program will take in the Raspberry Pi
+* Unit test Plant and Light classes, mocking the board
+* Connect hardware together
+* Feature test - i.e. put the sensor in air, the chilli plant, and the wet soil
+* Determine next user stories/ features
+
+*Blockers*
+* Issues with hardware, plugging things in incorrectly, things going 'pop'
+* Hardware merge conflicts (moving LEDs onto pi 4 pin board, conflict with soil moisture sensor)
