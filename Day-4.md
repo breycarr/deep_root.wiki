@@ -43,4 +43,30 @@
 * Re-organise project folders/ files
 * Unit test Plant/ Light classes?
 * Refactoring Light class
+* Work on code quality
 * New features/ user stories
+
+## Next Features
+* Interface? Brainstorm
+* Hardware? Tubes/ pump? Lights? Display with live readings?
+
+## Retro
+
+*What did we do today?*
+* TDD'd a controller - mocked controller dependencies (Light and Plant) successfully
+* Added the app loop
+* Combined the hardware onto one Raspberry Pi (LEDs and moisture sensor)
+* Feature tested our MVP
+* Achieved our MVP!
+
+*What went well?*
+* Seamless integration of hardware and software to make MVP
+* Mobbing the TDD process - learning more about testing and mocking in Python
+
+*Improvements*
+* DRY out code, reduce method length, refactor more throughout the process
+* Time block meetings - work on meeting focus
+
+*Next Steps*
+* More user stories
+* Work on code quality - refactor, DRY
