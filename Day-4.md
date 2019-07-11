@@ -11,7 +11,7 @@ Frankie
 Ollie
 * Woke up with the beginnings of a migraine, resolved by scooting. Annoyed by the readings maxing out but optimistic. Feeling positive about word mashups, would like to incorporate more of them into our project.
 
-*Tasks*
+*What do we want to do today*
 
 * Merge after code reviews (mob)
 * Create the controller - TDD with mocking (mob), create our MVP
