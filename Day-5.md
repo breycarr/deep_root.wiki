@@ -32,7 +32,7 @@ Hyped. Ollie doesn’t have a migraine. Laurence feeling good. Frankie is wicked
 
 ## Afternoon Standup
 _Check-in_
-Excited, slightly nervous about time but we should achieve MVP. Ben giving heads up about next week availability. Generally all feeling good though!
+* Excited, slightly nervous about time but we should achieve MVP. Ben giving heads up about next week availability. Generally all feeling good though!
 
 _What Did We Do During Solo Research?_
 * Frankie: Created Electron app to open from command line.
@@ -58,3 +58,30 @@ _Blockers_
 * Electron has a lot of unknown.
 * Unexpected bugs in code quality.
 * Getting JS and Python to work together. 
+
+
+## Retro
+_What did we do?_
+
+* Made new MVP and extension.
+* Individual research into tech stacks.
+* Researched and  agreed on tech stack. Python Electron. Consulted coach.
+* Hardware: Got touch screen working.
+* Software: Cleaned up code. From F -> D on Code Climate and up to 9/10 out of BCH. Issue of repetition in tests. See if new definition likes a method. Could create mock folder. 
+* We don’t have test coverage at the moment. 
+
+_What went well_
+* Morning meeting was good: deciding what to do next. Teamwork has been good. 
+* Getting screen set up.
+* Getting hype back.
+
+_What could we improve?_
+* Recognising when we’re blocked and potentially move on to something else.
+* Swapping driver/navigator
+* Everybody looking at Trello
+
+_Next Steps_
+* Reprogramming GPIO pins: Ollie and Frankie
+* Connecting soil sensor to screen.
+* Electron: Build welcome page to open on the Pi: Ben and Laurence
+* Find graph display for Electron.
