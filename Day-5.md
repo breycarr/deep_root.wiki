@@ -30,3 +30,31 @@ Hyped. Ollie doesn’t have a migraine. Laurence feeling good. Frankie is wicked
 
 **Final Decision: Electron!**
 
+## Afternoon Standup
+_Check-in_
+Excited, slightly nervous about time but we should achieve MVP. Ben giving heads up about next week availability. Generally all feeling good though!
+
+_What Did We Do During Solo Research?_
+* Frankie: Created Electron app to open from command line.
+* Ollie: created Electron app to call Python script, outputs in terminal 
+* Laurence: Creating Electron app, playing around with CSS, trying to get chartJS to show a graph.
+
+_What Are We Doing?_
+
+*Hardware*
+* Connect screen: Ollie + Laurence
+* Reprogramming GPIO. Can we check pinout from command line as software team need to use Pi.
+* Connect screen and sensor at the same time.
+
+*Software*
+* Code quality -> connect to Pi4 to test it all still works: Ben + Frankie
+* Check it on mac for pytest.
+* Creating ElectronJS interface: Potential mobbing
+* Join JS to Python.
+* If all done: update README.
+
+_Blockers_
+* Is GPIO difficult to reprogramme?
+* Electron has a lot of unknown.
+* Unexpected bugs in code quality.
+* Getting JS and Python to work together. 
