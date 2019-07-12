@@ -19,5 +19,14 @@ Hyped. Ollie doesn’t have a migraine. Laurence feeling good. Frankie is wicked
 * Learning to re-programming the pins.
 
 *Who's Doing What?*
-
 *Group research into stack then after decision split into pairs by 11:30.
+
+## Regroup to Decide Teck Stack
+* Tkinter for Python - Raspberry Pi inbuilt. 
+* Could use API instead of database? MongoDB is a database but not relational. Most popular database for modern apps. API means won’t reload.
+* JS, HHTML/CSS, Electron -> Run as Desktop app but chrome. How well does this interact with Python? What point does Electron start to work solely in JS? GgraphJS. Python commonly used for graphing - lots of good libraries. Electron can do Linux apps. Potential blocker is making backend Python to talk to front-end JS talk using Electron.  [Building a deployable Python-Electron App - Andy Bulka - Medium](https://medium.com/@abulka/electron-python-4e8c807bfa5e)
+* Will be an API but not remote one. Need a database. 
+* Checked with coach that our tech stack made sense --> Got the green light🚦
+
+**Final Decision: Electron!**
+
