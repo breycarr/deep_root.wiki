@@ -1,4 +1,4 @@
-## MVP 2 
+## Integrated Touch Screen App
 
 * Desktop page that takes reading and second page shows graph.
 * Just graph page with start monitoring button.
