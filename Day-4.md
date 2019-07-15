@@ -18,6 +18,9 @@
 * Mocking in Python
 * Soil readings/ calibration
 
+*Whiteboard notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/11july_morning_standup.jpg?raw=true)
+
 ## Afternoon Standup
 
 *Check-in*
@@ -36,6 +39,9 @@
 *Blockers*
 * Issues with hardware, plugging things in incorrectly, things going 'pop'
 * Hardware merge conflicts (moving LEDs onto pi 4 pin board, conflict with soil moisture sensor)
+
+*Whiteboard notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/11july_afternoon_standup.jpg?raw=true)
 
 ## Post-MVP Meeting
 
@@ -70,3 +76,6 @@
 *Next Steps*
 * More user stories
 * Work on code quality - refactor, DRY
+
+*Whiteboard notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/11july_retro.jpg?raw=true)
