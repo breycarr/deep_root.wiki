@@ -21,6 +21,9 @@ Hyped. Ollie doesn’t have a migraine. Laurence feeling good. Frankie is wicked
 *Who's Doing What?*
 *Group research into stack then after decision split into pairs by 11:30.
 
+*Whiteboard notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/12july_morning_standup.jpg)
+
 ## Regroup to Decide Teck Stack
 * Tkinter for Python - Raspberry Pi inbuilt. 
 * Could use API instead of database? MongoDB is a database but not relational. Most popular database for modern apps. API means won’t reload.
@@ -59,6 +62,8 @@ _Blockers_
 * Unexpected bugs in code quality.
 * Getting JS and Python to work together. 
 
+*Whiteboard notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/12july_afternoon_standup.jpg?raw=true)
 
 ## Retro
 _What did we do?_
@@ -85,3 +90,6 @@ _Next Steps_
 * Connecting soil sensor to screen.
 * Electron: Build welcome page to open on the Pi: Ben and Laurence
 * Find graph display for Electron.
+
+*Whiteboard notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/12july_retro.jpg?raw=true)
