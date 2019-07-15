@@ -1,4 +1,4 @@
-## Stand Up
+## Morning Stand Up
 #### Check-in
 Feeling good, happy to have got the Pi hardware sorted over the weekend. Some restless nights, JavaScript dreams and mozzy bites
 #### What are we doing today?
@@ -26,12 +26,11 @@ Feeling good, happy to have got the Pi hardware sorted over the weekend. Some re
 #### Whiteboard notes
 ![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/15july_morning_standup.jpg?raw=true)
 
-
-Afternoon Stand-Up
-_Check-in_
+## Afternoon Stand-Up
+#### Check-in
 Tired / slow. Chilled.
 
-_Tasks_
+#### Tasks
 * Add time to DB entries and mock time.
 * *Pass in soil reading to database*
 * More TDD in Pytest with databases.
@@ -45,11 +44,39 @@ _Tasks_
 Without database : 
 In JavaScript can get reading and change the colour of background.
 
-_Blockers_
+#### Blockers
 * JavaScript Loop with stop and start. Like .sleep.
 * Integrating graph with database.
 * Find way to scroll back on graph. We need to merge database. We’ll need `.all` method to get all the readings on the graph. And then add live graph. 
 
+#### Timeboxing
 At 3:30
 * Ben + Frankie : start and stop button, bring up alert and change text.
 * Laurence + Ollie : add time and get readings. Start button will have event listener, regroup at 3:30
+
+#### Whiteboard notes
+
+## Retro
+#### What did we do today?
+* Set up databases (test & development)
+  * TDD'd methods (create_entry, get_all)
+* Real time graph with start stop functionality
+
+#### What went well
+* Almost at App MVP
+* Adapting to new technologies (eel, plotly.js)
+* Research to resolve problems and find information we need
+* Feel like there's a lot less uncertainty
+* Discipline with the Agile ceremonies
+
+#### What could we improve?
+* Eat/break more often/when needed
+* Be careful of burnout
+* Self-care
+
+#### Next steps
+* Save sensor readings to database
+* Combine graph with sensor readings (database)
+* Finish app MVP
+
+#### Whiteboard notes
