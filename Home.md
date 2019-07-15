@@ -11,6 +11,8 @@
 
 [MVP and User Stories](https://github.com/breycarr/deep_root/wiki/MVP)
 
+[Post MVP Project Development](https://github.com/breycarr/deep_root/wiki/Project-Development)
+
 ## Dev Diaries
 #### Sprint 1: How does your garden grow?
 [8 July](https://github.com/breycarr/deep_root/wiki/Day-1) | [9 July](https://github.com/breycarr/deep_root/wiki/Day-2) | [10 July](https://github.com/breycarr/deep_root/wiki/Day-3) | [11 July](https://github.com/breycarr/deep_root/wiki/Day-4)
