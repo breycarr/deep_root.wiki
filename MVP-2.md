@@ -20,3 +20,8 @@ _Additional Features_
 * Update plant height —> Plant height recorded and date it was added
 * See plant growth —> Shows height graph 
 
+_MVP Whiteboarding_
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/deeproot_app_MVP.jpg?raw=true)
+
+_App expansion whiteboarding_
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/deeproot_app_planning.jpg?raw=true)
