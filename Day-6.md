@@ -24,3 +24,4 @@ Feeling good, happy to have got the Pi hardware sorted over the weekend. Some re
 * ~~Mocking~~ NOT ANYMORE!
 * Balancing tasks to make sure everyone gets good learning!
 #### Whiteboard notes
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/15july_morning_standup.jpg?raw=true)
