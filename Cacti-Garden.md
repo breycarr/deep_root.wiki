@@ -8,3 +8,12 @@ At each of our ceremonies, a member of the team drew a cactus.
 
 ## Day 3
 <img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus7.jpg?raw=true' width='30%' height='30%'> <img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus8.jpg?raw=true' width='30%' height='30%'> <img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus9.jpg?raw=true' width='30%' height='30%'>
+
+## Day 4
+<img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus10.jpg?raw=true' width='30%' height='30%'> <img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus11.jpg?raw=true' width='30%' height='30%'> <img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus12.jpg?raw=true' width='30%' height='30%'> 
+
+## Day 5
+<img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus13.jpg?raw=true' width='30%' height='30%'> <img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus14.jpg?raw=true' width='30%' height='30%'> <img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus15.jpg?raw=true' width='30%' height='30%'> 
+
+## Day 6
+<img src='https://github.com/breycarr/deep_root/blob/master/public/images/cacti/cactus16.jpg?raw=true' width='30%' height='30%'> 
