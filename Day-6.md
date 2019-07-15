@@ -21,6 +21,6 @@ Feeling good, happy to have got the Pi hardware sorted over the weekend. Some re
   * Do we use AJAX?
 * Choosing eel or electron
 * Quantity of things to do
-* -Mocking- NOT ANYMORE!
+* ~~Mocking~~ NOT ANYMORE!
 * Balancing tasks to make sure everyone gets good learning!
 #### Whiteboard notes
