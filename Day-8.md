@@ -22,3 +22,23 @@
 
 *Whiteboard notes*
 ![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/17july_morning_standup.jpg?raw=true)
+
+# Afternoon Stand-Up
+
+*Check-in*
+
+* Feeling good after debugging the touch screen issue - we tightened the loop
+
+*What are we doing this afternoon?*
+
+* Deploying Travis update to Pi
+* GUI - border colours, scaling graph and the page
+* Icon/ deploying as a desktop app
+* Reset button for live graph (probably a screen refresh)
+
+*Blockers*
+
+* Moisture sensor stops taking readings after fixing tests.
+* Creating a desktop icon.
+* Scaling the graph/ page to fit within the size of the touch screen.
+* Running out of time.
