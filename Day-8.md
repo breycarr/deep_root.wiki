@@ -73,4 +73,4 @@
 * Update README
 * Produce presentation/ practice
 * Write blog post (Ben)
-* Refactor code, work on code quality, run through linter, tests in a seperate folder
+* Refactor code, work on code quality, run through linter, tests in a separate folder
