@@ -43,6 +43,9 @@
 * Scaling the graph/ page to fit within the size of the touch screen.
 * Running out of time.
 
+*Whiteboard notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/17july_afternoon_standup.jpg?raw=true)
+
 # Retro
 
 *What did we do today?*
@@ -74,3 +77,6 @@
 * Produce presentation/ practice
 * Write blog post (Ben)
 * Refactor code, work on code quality, run through linter, tests in a separate folder
+
+*Whiteboard notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/17july_retro.jpg?raw=true)
