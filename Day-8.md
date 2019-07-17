@@ -19,3 +19,6 @@
 * Communication between eel/ python/ javascript.
 * Catching up after missing a day.
 * Running out of time to implement the features we want.
+
+*Whiteboard notes*
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/17july_morning_standup.jpg?raw=true)
