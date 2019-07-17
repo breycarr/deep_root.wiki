@@ -15,7 +15,7 @@
 * Time running low
 
 #### Whiteboard notes
-
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/16july_morning_standup.jpg?raw=true)
 
 ## Afternoon Stand-Up
 
@@ -36,6 +36,7 @@
 * Changing the graph axes (time vs reading)
 
 #### Whiteboard notes
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/16july_afternoon_standup.jpg?raw=true)
 
 ## Retro
 #### What did we do today?
@@ -64,3 +65,4 @@
 * App icon/deploy
 
 #### Whiteboard notes
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/16july_retro.jpg?raw=true)
