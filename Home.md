@@ -17,4 +17,4 @@
 #### Sprint 1: How does your garden grow?
 [8 July](https://github.com/breycarr/deep_root/wiki/Day-1) | [9 July](https://github.com/breycarr/deep_root/wiki/Day-2) | [10 July](https://github.com/breycarr/deep_root/wiki/Day-3) | [11 July](https://github.com/breycarr/deep_root/wiki/Day-4)
 #### Sprint 2: Enter the Touch Screen
-[12 July](https://github.com/breycarr/deep_root/wiki/Day-5) | [15 July](https://github.com/breycarr/deep_root/wiki/Day-6) | [16 July](https://github.com/breycarr/deep_root/wiki/Day-7)
+[12 July](https://github.com/breycarr/deep_root/wiki/Day-5) | [15 July](https://github.com/breycarr/deep_root/wiki/Day-6) | [16 July](https://github.com/breycarr/deep_root/wiki/Day-7)| [17 July](https://github.com/breycarr/deep_root/wiki/Day-8)
