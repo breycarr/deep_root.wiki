@@ -42,3 +42,35 @@
 * Creating a desktop icon.
 * Scaling the graph/ page to fit within the size of the touch screen.
 * Running out of time.
+
+# Retro
+
+*What did we do today?*
+* We passed our Travis build
+* Scaled GUI to touch screen
+* Change background colour with level of soil moisture reading
+* Debugged touch screen
+* Ate a salad (Laurence)
+
+*What went well?*
+* Debugging
+* Everything we did today
+* Sense of achievement
+* Being realistic with our expectations/ scope of project
+
+*What could we improve?*
+* Leave more time for lunch
+* Ask for help quickly if stuck
+* Use Trello more
+* Switching pairs during the day
+* Balancing pairs
+
+*Next steps*
+* Reset button
+* Desktop icon
+* Fun with styling, fun fonts, gifs
+* Wrap up hardware into neat package, make it more stable & self contained
+* Update README
+* Produce presentation/ practice
+* Write blog post (Ben)
+* Refactor code, work on code quality, run through linter, tests in a seperate folder
