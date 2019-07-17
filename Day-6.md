@@ -55,6 +55,7 @@ At 3:30
 * Laurence + Ollie : add time and get readings. Start button will have event listener, regroup at 3:30
 
 #### Whiteboard notes
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/15july_afternoon_standup.jpg?raw=true)
 
 ## Retro
 #### What did we do today?
@@ -80,3 +81,4 @@ At 3:30
 * Finish app MVP
 
 #### Whiteboard notes
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/15july_retro.jpg?raw=true)
