@@ -19,6 +19,9 @@ _Blockers_
 * Breaking things last minute
 * Demo/video
 
+_Whiteboard notes_
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/18july_morning_standup.jpg?raw=true)
+
 ## Practise Interview Feedback
 
 - Would not start at team process, would start at what did we build + why.
@@ -52,3 +55,6 @@ _Blockers_
 * Merge conflicts.
 * Trying to squeeze things in at the last minute.
 * Is it possible to customise Local Host? Time block it for 30 minutes. 
+
+_Whiteboard notes_
+![](https://github.com/breycarr/deep_root/blob/master/public/images/ceremonies/18july_afternon_standup.jpg?raw=true)
