@@ -20,4 +20,4 @@
 [12 July](https://github.com/breycarr/deep_root/wiki/Day-5) | [15 July](https://github.com/breycarr/deep_root/wiki/Day-6) | [16 July](https://github.com/breycarr/deep_root/wiki/Day-7) | [17 July](https://github.com/breycarr/deep_root/wiki/Day-8)
 
 ## Final Presentation
-<iframe width="560" height="315" src="https://www.youtube.com/embed/uyA6-huFdtE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Makers Demo Day Presentation - Deep Root](http://img.youtube.com/vi/v=uyA6-huFdtE/0.jpg)](https://www.youtube.com/watch?v=uyA6-huFdtE)
