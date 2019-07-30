@@ -19,5 +19,5 @@
 #### Sprint 2: Enter the Touch Screen
 [12 July](https://github.com/breycarr/deep_root/wiki/Day-5) | [15 July](https://github.com/breycarr/deep_root/wiki/Day-6) | [16 July](https://github.com/breycarr/deep_root/wiki/Day-7) | [17 July](https://github.com/breycarr/deep_root/wiki/Day-8)
 
-## Final Presentation
-[![Makers Demo Day Presentation - Deep Root](http://img.youtube.com/vi/v=uyA6-huFdtE/0.jpg)](https://www.youtube.com/watch?v=uyA6-huFdtE)
+## Makers Demo Day Presentation
+[![Demo Day Presentation](https://img.youtube.com/vi/uyA6-huFdtE/0.jpg)](https://www.youtube.com/watch?v=uyA6-huFdtE)
